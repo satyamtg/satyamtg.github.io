@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.1.3] — 2026-11-28
+
+### Changed
+- CI: `actions/checkout` and `actions/setup-node` bumped to v5
+
+---
+
 ## [1.1.2] — 2026-11-28
 
 ### Fixed
