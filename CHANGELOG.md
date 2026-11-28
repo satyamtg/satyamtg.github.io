@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.1.4] — 2026-11-28
+
+### Fixed
+- WorkCard: card style typed as framer-motion `MotionStyle`, fixing the CI type error (`CSSProperties` not assignable to `MotionStyle`)
+
+---
+
 ## [1.1.3] — 2026-11-28
 
 ### Changed
