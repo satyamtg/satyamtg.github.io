@@ -1,4 +1,4 @@
-import{r as w,u as Y,j as n,A as k}from"./vendor-three-BfVex51G.js";import"./vendor-react-C9UvMUQl.js";const H=`
+import{r as w,u as Y,j as n,A as k}from"./vendor-three-BCRmRFel.js";import"./vendor-react-Cl_kqviw.js";const H=`
   attribute vec3 color;
   varying vec3 vColor;
   void main() {
