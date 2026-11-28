@@ -114,7 +114,7 @@ const Hero: React.FC = () => {
 
   return (
     <section
-      className="relative flex h-screen w-full flex-col items-center justify-center overflow-hidden"
+      className="relative flex h-screen w-full flex-col items-center justify-center overflow-x-clip"
       aria-label="Introduction"
     >
       {/* ── Hero Content ─────────────────────────────────────────── */}
@@ -290,7 +290,7 @@ const NameLine: React.FC<NameLineProps> = ({ text, delay, gradient = false, isDy
   if (isDynamic) {
     return (
       <span
-        className="font-display font-bold text-[clamp(2.2rem,11vw,10rem)] bg-gradient-to-r from-[#FFFFFF] via-[#E2D9F3] to-[#D0BCFF] bg-clip-text text-transparent transition-all duration-300"
+        className="inline-block whitespace-nowrap py-[0.1em] font-display font-bold text-[clamp(2.2rem,9vw,10rem)] bg-gradient-to-r from-[#FFFFFF] via-[#E2D9F3] to-[#D0BCFF] bg-clip-text text-transparent transition-all duration-300"
         style={{ willChange: 'transform' }}
       >
         {text}
@@ -300,7 +300,7 @@ const NameLine: React.FC<NameLineProps> = ({ text, delay, gradient = false, isDy
 
   return (
     <motion.span
-      className={`inline-flex overflow-hidden font-display font-bold text-[clamp(2.2rem,11vw,10rem)] ${
+      className={`inline-flex overflow-hidden whitespace-nowrap py-[0.1em] font-display font-bold text-[clamp(2.2rem,9vw,10rem)] ${
         gradient
           ? 'bg-gradient-to-r from-[#FFFFFF] via-[#E2D9F3] to-[#D0BCFF] bg-clip-text text-transparent'
           : 'text-primary'
