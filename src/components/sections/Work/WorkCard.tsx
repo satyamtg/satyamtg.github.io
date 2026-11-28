@@ -2,7 +2,7 @@ import MetricCard from '@/components/ui/MetricCard';
 import { cn } from '@/lib/cn';
 import { getChipStyle } from '@/lib/palette';
 import type { WorkItem } from '@/types';
-import { motion } from 'framer-motion';
+import { motion, type MotionStyle } from 'framer-motion';
 import React from 'react';
 
 interface WorkCardProps {
@@ -34,7 +34,7 @@ const WorkCard: React.FC<WorkCardProps> = ({
         'flex flex-col gap-7',
         fullWidth && 'md:col-span-2',
       )}
-      style={{ '--card-accent': accentColor } as React.CSSProperties}
+      style={{ '--card-accent': accentColor } as MotionStyle}
       onMouseMove={handleMouseMove}
       initial={{ opacity: 0, y: 48 }}
       whileInView={{ opacity: 1, y: 0 }}
