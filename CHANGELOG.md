@@ -6,6 +6,16 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.1.2] — 2026-11-28
+
+### Fixed
+- Hero: résumé variant dropdown no longer clipped at the section's bottom edge
+- Hero: name sized down to fit narrow viewports; descenders no longer cut off
+- Added missing `favicon.svg`
+- Removed unused local résumé PDF (served from GitHub Releases)
+
+---
+
 ## [1.1.1] — 2026-07-19
 
 ### Fixed
