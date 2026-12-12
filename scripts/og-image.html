@@ -1,0 +1,126 @@
+<!doctype html>
+<!--
+  Source for public/og-image.png (the link-preview card, 1200x630).
+  Regenerate from the repo root:
+
+    google-chrome --headless=new --disable-gpu --hide-scrollbars \
+      --force-device-scale-factor=1 --window-size=1200,630 \
+      --virtual-time-budget=12000 \
+      --screenshot="$PWD/public/og-image.png" "file://$PWD/scripts/og-image.html"
+
+  Needs network access once, for the Google Fonts the site itself uses.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>og-image</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@500&family=JetBrains+Mono:wght@500&display=block"
+    rel="stylesheet"
+  />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 1200px; height: 630px; background: #0F0D13; overflow: hidden; }
+
+    .card {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      padding: 68px 80px;
+      color: #E6E1E5;
+      background:
+        radial-gradient(820px 460px at 90% -8%, rgba(124, 58, 237, 0.34), transparent 62%),
+        radial-gradient(640px 400px at -6% 112%, rgba(239, 184, 200, 0.14), transparent 62%),
+        #0F0D13;
+    }
+
+    #wave { position: absolute; inset: 0; width: 1200px; height: 630px; }
+
+    .content { position: relative; z-index: 1; }
+
+    .label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font: 500 21px/1 'JetBrains Mono', monospace;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #CAC4D0;
+    }
+    .dot { width: 12px; height: 12px; border-radius: 50%; background: #D0BCFF; }
+
+    h1 {
+      margin-top: 36px;
+      font: 700 142px/0.92 'Space Grotesk', sans-serif;
+      letter-spacing: -0.045em;
+    }
+    h1 span { display: block; }
+    .first { color: #E6E1E5; }
+    .last {
+      background: linear-gradient(135deg, #FFFFFF 25%, #E2D9F3 65%, #C4B5FD 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .tagline {
+      margin-top: 30px;
+      font: 500 40px/1.1 'Space Grotesk', sans-serif;
+      color: #CAC4D0;
+    }
+    .tagline b { font-weight: 500; color: #D0BCFF; }
+
+    .proof { position: absolute; z-index: 1; left: 80px; bottom: 60px; display: flex; gap: 14px; }
+    .pill {
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(208, 188, 255, 0.32);
+      background: rgba(208, 188, 255, 0.09);
+      font: 500 22px/1 'Inter', sans-serif;
+      color: #D0BCFF;
+    }
+
+    .url {
+      position: absolute; z-index: 1; right: 80px; bottom: 70px;
+      font: 500 21px/1 'JetBrains Mono', monospace;
+      color: #938F99;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <svg id="wave" viewBox="0 0 1200 630" aria-hidden="true"></svg>
+
+    <div class="content">
+      <div class="label"><span class="dot"></span>Senior Software Engineer · TATA 1mg</div>
+      <h1><span class="first">Satyam</span><span class="last">Kumar</span></h1>
+      <p class="tagline"><b>AI agents</b> &amp; developer platforms</p>
+    </div>
+
+    <div class="proof">
+      <span class="pill">DeputyDev · 300+ engineers</span>
+      <span class="pill">31.8% shorter PR review cycles</span>
+    </div>
+    <div class="url">satyamtg.github.io</div>
+  </div>
+
+  <script>
+    // Faint dotted wave on the right, echoing the particle-wave hero.
+    const rows = 15, cols = 72;
+    let dots = '';
+    for (let r = 0; r < rows; r++) {
+      for (let i = 0; i < cols; i++) {
+        const x = 500 + i * 10;
+        const y = 150 + r * 30 + Math.sin(i * 0.21 + r * 0.55) * 26;
+        const fadeX = Math.min(1, i / (cols * 0.7));
+        const fadeY = 1 - Math.abs(r - rows / 2) / (rows * 0.75);
+        const o = (0.5 * fadeX * fadeY).toFixed(2);
+        dots += `<circle cx="${x}" cy="${y.toFixed(1)}" r="1.9" fill="#D0BCFF" opacity="${o}"/>`;
+      }
+    }
+    document.getElementById('wave').innerHTML = dots;
+  </script>
+</body>
+</html>
