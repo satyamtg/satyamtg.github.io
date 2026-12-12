@@ -47,6 +47,10 @@ Content lives in `src/data/portfolio.ts`. Edit it there rather than in component
 
 Résumé PDFs are not stored in the repo. The download buttons link to the latest GitHub Release assets (`resume-modern.pdf` and the other variants). Upload new PDFs to a release with the same file names to update them without a code change.
 
+## Link preview image
+
+`public/og-image.png` (1200×630) is the card shown when the site is shared on LinkedIn, X or Slack. Its source is `scripts/og-image.html`, and the command to regenerate it is in that file's header. After changing it, re-scrape the page with LinkedIn's Post Inspector, because platforms cache previews.
+
 ## Deployment
 
 Pushes to `master` run `.github/workflows/deploy.yml`, which type-checks, builds, and publishes `dist/` to GitHub Pages.

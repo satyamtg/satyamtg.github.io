@@ -9,9 +9,9 @@ export const META: PortfolioMeta = {
   name: 'Satyam Kumar',
   firstName: 'SATYAM',
   lastName: 'KUMAR',
-  role: 'SDE III',
+  role: 'Senior Software Engineer',
   company: 'TATA 1mg',
-  tagline: 'AI Systems Architect. Building tools that make engineers faster.',
+  tagline: 'AI agents & developer platforms. Building tools that make engineers faster.',
   email: 'io.satyamtg@gmail.com',
   resumeUrl: `${RESUME_RELEASE_BASE}/resume-modern.pdf`,
   resumeVariants: [

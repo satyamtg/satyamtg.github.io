@@ -47,13 +47,13 @@ const About: React.FC = () => {
           className="m3-card p-5 sm:p-8 md:p-10 md:col-span-8 flex flex-col gap-6"
         >
           <h2 className="relative z-10 font-display text-3xl font-bold text-primary md:text-4xl leading-tight">
-            AI Systems Architect,<br />
-            <span className="text-gradient">Backend Developer.</span>
+            Senior Software Engineer,<br />
+            <span className="text-gradient">AI agents & developer platforms.</span>
           </h2>
 
           <div className="relative z-10 flex flex-col gap-5 font-body text-[0.95rem] leading-relaxed text-secondary">
             <p>
-              I am an SDE III at{' '}
+              I am a Senior Software Engineer (SDE III) at{' '}
               <a
                 href="https://www.1mg.com"
                 target="_blank"
