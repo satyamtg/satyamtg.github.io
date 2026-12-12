@@ -67,7 +67,7 @@ export const WORK: WorkItem[] = [
           'Built and shipped DeputyDev — multi-model AI assistant + CLI deployed to 300+ engineers, backed by arxiv research',
           'Overhauled query-solving, history, and intent systems — speed 3–4x, chat errors 300+ → <100/day',
           'Re-architected payments/refunds pipeline — 50% less memory, 30% lower latency; refactored Python backend with UV + Ruff',
-          'Enhanced Care Plan & Loyalty — 6x adoption (200 → 1,200 orders/day), 30× faster third-party integrations',
+          'Enhanced Care Plan & Loyalty — 6x adoption (200 → 1,200 orders/day)',
         ],
       },
       {
@@ -80,7 +80,7 @@ export const WORK: WorkItem[] = [
       },
     ],
     metrics: [
-      { value: 30, suffix: '%+', label: 'engineering throughput', decimals: 0 },
+      { value: 31.8, suffix: '%', label: 'shorter PR review cycles', decimals: 1 },
       { value: 60, suffix: '%+', label: 'latency & error reduction', decimals: 0 },
       { value: 6, suffix: 'x', label: 'loyalty system adoption', decimals: 0 },
     ],

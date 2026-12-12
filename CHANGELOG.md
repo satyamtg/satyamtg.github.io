@@ -6,6 +6,15 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.1.6] — 2026-12-12
+
+### Fixed
+- About: role label "SDE 3" → "SDE III" (missed in the 1.1.0 standardisation)
+- Work (TATA 1mg, SDE II): removed "30× faster third-party integrations" from the Care Plan & Loyalty line; the 30× applies only to the SDE I partner-onboarding system
+- Work (TATA 1mg): hero metric "30%+ engineering throughput" replaced with the paper's measured "31.8% shorter PR review cycles" (arXiv:2509.19708)
+
+---
+
 ## [1.1.5] — 2026-12-12
 
 ### Fixed
