@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.1.5] — 2026-12-12
+
+### Fixed
+- About: education card read "IIT Kalyani"; corrected to "IIIT Kalyani" (Indian Institute of Information Technology, Kalyani)
+
+---
+
 ## [1.1.4] — 2026-11-28
 
 ### Fixed
