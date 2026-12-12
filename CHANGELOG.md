@@ -6,6 +6,19 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.2.0] — 2026-12-12
+
+### Added
+- Link preview card: `public/og-image.png` (1200×630), with its source in `scripts/og-image.html`, plus `og:image` and `twitter:image` tags so shared links show an image
+- `og:site_name`, `og:image:alt`, a canonical link, and Twitter title/description tags
+- JSON-LD `Person` structured data (name, role, employer, profile links) so search engines can tell this site's owner apart from other people with the same name
+- `<noscript>` fallback with a plain-HTML summary and links, for crawlers and visitors without JavaScript
+
+### Changed
+- Positioning aligned to "Senior Software Engineer · AI agents & developer platforms" across the page title, meta descriptions, hero label and tagline, and the About heading and intro
+
+---
+
 ## [1.1.6] — 2026-12-12
 
 ### Fixed
