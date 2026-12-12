@@ -53,7 +53,7 @@ const About: React.FC = () => {
 
           <div className="relative z-10 flex flex-col gap-5 font-body text-[0.95rem] leading-relaxed text-secondary">
             <p>
-              I am an SDE 3 at{' '}
+              I am an SDE III at{' '}
               <a
                 href="https://www.1mg.com"
                 target="_blank"
