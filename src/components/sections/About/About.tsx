@@ -164,7 +164,7 @@ const About: React.FC = () => {
           <div className="relative z-10 flex flex-col gap-5 font-body text-[0.88rem] leading-relaxed text-secondary">
             <div className="flex flex-col gap-1">
               <span className="text-xs font-semibold text-accent uppercase tracking-wider font-mono">B.Tech CS</span>
-              <span className="text-primary font-medium text-sm">IIIT Kalyani · CGPA 9.26/10</span>
+              <span className="text-primary font-medium text-sm">IIIT Kalyani · CGPA 9.17/10</span>
             </div>
             <div className="h-px bg-white/5" />
             <div className="flex flex-col gap-1">
