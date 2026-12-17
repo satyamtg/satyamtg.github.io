@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.2.1] — 2026-12-17
+
+### Fixed
+- About: education card CGPA corrected from 9.26 to 9.17 (matches LinkedIn and the corrected résumé)
+
+---
+
 ## [1.2.0] — 2026-12-12
 
 ### Added
