@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.2.2] — 2026-12-19
+
+### Changed
+- Work (TATA 1mg, SDE III): the catalog line is now PULSE (live multi-agent catalog creation and audit; Tata InnoVista 2026), moved to second position
+
+---
+
 ## [1.2.1] — 2026-12-17
 
 ### Fixed
