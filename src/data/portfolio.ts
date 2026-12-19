@@ -54,10 +54,10 @@ export const WORK: WorkItem[] = [
         period: 'Apr 2026 – Present',
         highlights: [
           'Authored persistent multi-agent orchestration framework (PydanticAI) — adopted as core layer across 6+ internal AI products',
+          'Built PULSE, a live multi-agent catalog system with human approval on every change: 4K+ pages audited, 400+ created; showcased at Tata InnoVista 2026',
           'Built autonomous coding-agent infra with async execution, pause/resume checkpoints, real-time streaming',
           'Extended DeputyDev: Tree-sitter parsing, semantic vector search, multi-provider LLM routing with fallback',
           'Built 1mg MCP — authenticated MCP server exposing commerce tools (search, cart, checkout, order tracking)',
-          'Designed AI-assisted catalog system: 40+ entity types, human-in-the-loop approval, full audit history',
         ],
       },
       {
