@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.2.3] — 2026-12-19
+
+### Changed
+- CI: the deploy build moves from Node 22 to Node 26, pinned to 26.15.1 in `.nvmrc`. 26.15.1 is the first 26.x release with the fix for CVE-2026-143945 (`JSON.parse`)
+
+---
+
 ## [1.2.2] — 2026-12-19
 
 ### Changed

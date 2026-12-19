@@ -11,7 +11,7 @@ Personal portfolio site for Satyam Kumar, a software engineer. Single-page app w
 
 ## Getting started
 
-Requires Node 22 and Yarn (Berry, see `.yarnrc.yml`).
+Requires Node 26.15.1 or newer (pinned in `.nvmrc`; earlier 26.x releases have a critical `JSON.parse` flaw) and Yarn (Berry, see `.yarnrc.yml`).
 
 ```bash
 yarn install
