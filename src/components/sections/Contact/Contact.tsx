@@ -73,7 +73,7 @@ const Contact: React.FC = () => (
         viewport={{ once: true }}
         transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
       >
-        Open to interesting roles, collaborations, and conversations about AI and developer tooling.
+        Open to interesting collaborations and conversations about AI and developer tooling.
       </motion.p>
 
       {/* CTA */}
