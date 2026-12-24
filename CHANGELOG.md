@@ -6,6 +6,13 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.2.4] — 2026-12-24
+
+### Changed
+- Contact: reworded the line under the heading
+
+---
+
 ## [1.2.3] — 2026-12-19
 
 ### Changed
